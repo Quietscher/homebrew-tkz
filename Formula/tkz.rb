@@ -5,21 +5,21 @@
 class Tkz < Formula
   desc "TUI OAuth token manager — get bearer tokens with one keypress"
   homepage "https://github.com/Quietscher/tkz"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_darwin_amd64.tar.gz"
-      sha256 "220d72829097dae2f40f3349bfb7c54a9b46da8872032925afa9179a144c8ca1"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.2/tkz_0.1.2_darwin_amd64.tar.gz"
+      sha256 "3d0e20552ed141ca1c8bad81c5b5ff2ef860312bab75fe3f22a65898f8f449a2"
 
       define_method(:install) do
         bin.install "tkz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_darwin_arm64.tar.gz"
-      sha256 "67911ba651788c78a2ff4dd5e332a2b8a4cd82e60f09b6eb75029078d036e661"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.2/tkz_0.1.2_darwin_arm64.tar.gz"
+      sha256 "cd07153564c894c41fc60cf905a7f8dc77e1ecec81413f298b3ee1f1de06b641"
 
       define_method(:install) do
         bin.install "tkz"
@@ -29,15 +29,15 @@ class Tkz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_linux_amd64.tar.gz"
-      sha256 "8fc8f93bf5c9d9f3db878f0acbb2076ee9e3e9ed283bfc6110900ba0c8f4a758"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.2/tkz_0.1.2_linux_amd64.tar.gz"
+      sha256 "4753462d301c884329af94c3a2e327f1da683728344727f0896f06c2a0bf5497"
       define_method(:install) do
         bin.install "tkz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_linux_arm64.tar.gz"
-      sha256 "1eb60b9e31cbfffa3e7134832655f3cd23879b0346610caf3d7c735ad5b24f4b"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.2/tkz_0.1.2_linux_arm64.tar.gz"
+      sha256 "f76352f43160a6289fe217802a8983af1946c7bdef40cd26407a595f2b3edaf7"
       define_method(:install) do
         bin.install "tkz"
       end
