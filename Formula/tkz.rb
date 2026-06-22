@@ -5,23 +5,23 @@
 class Tkz < Formula
   desc "TUI OAuth token manager — get bearer tokens with one keypress"
   homepage "https://github.com/Quietscher/tkz"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.0/tkz_0.1.0_darwin_amd64.tar.gz"
-      sha256 "2371e750cffe2a85af776211a5fa4cbe8731a8f981378f3a2724d46bb3031917"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_darwin_amd64.tar.gz"
+      sha256 "220d72829097dae2f40f3349bfb7c54a9b46da8872032925afa9179a144c8ca1"
 
-      def install
+      define_method(:install) do
         bin.install "tkz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.0/tkz_0.1.0_darwin_arm64.tar.gz"
-      sha256 "5483edee52b7517a90b9a4fce158920839da515d9c4f663cb345ee539b27d9c2"
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_darwin_arm64.tar.gz"
+      sha256 "67911ba651788c78a2ff4dd5e332a2b8a4cd82e60f09b6eb75029078d036e661"
 
-      def install
+      define_method(:install) do
         bin.install "tkz"
       end
     end
@@ -29,16 +29,16 @@ class Tkz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.0/tkz_0.1.0_linux_amd64.tar.gz"
-      sha256 "a6020a033c27ba751ec7c4437ff0027ce9a49d65d74819764ec2d99b3a68373c"
-      def install
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_linux_amd64.tar.gz"
+      sha256 "8fc8f93bf5c9d9f3db878f0acbb2076ee9e3e9ed283bfc6110900ba0c8f4a758"
+      define_method(:install) do
         bin.install "tkz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Quietscher/tkz/releases/download/0.1.0/tkz_0.1.0_linux_arm64.tar.gz"
-      sha256 "876bd947290460bc9fdb70ac702783c1adfb3ea082a8dab517528b4c7b3c7d87"
-      def install
+      url "https://github.com/Quietscher/tkz/releases/download/0.1.1/tkz_0.1.1_linux_arm64.tar.gz"
+      sha256 "1eb60b9e31cbfffa3e7134832655f3cd23879b0346610caf3d7c735ad5b24f4b"
+      define_method(:install) do
         bin.install "tkz"
       end
     end
